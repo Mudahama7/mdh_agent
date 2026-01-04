@@ -1,0 +1,128 @@
+{
+  "company_name": "mdh",
+  "year": 2025,
+  "currency_unit": "kFC",
+  "stock_unit": "%",
+  "data": [
+    {
+      "month": 1,
+      "revenue": 450,
+      "expenses": 320,
+      "profit": 130,
+      "customer_acquisition": 80,
+      "marketing_spend": 50,
+      "product_launched": false,
+      "stock_price_change": 1.5
+    },
+    {
+      "month": 2,
+      "revenue": 480,
+      "expenses": 330,
+      "profit": 150,
+      "customer_acquisition": 95,
+      "marketing_spend": 55,
+      "product_launched": false,
+      "stock_price_change": 2.2
+    },
+    {
+      "month": 3,
+      "revenue": 560,
+      "expenses": 350,
+      "profit": 210,
+      "customer_acquisition": 120,
+      "marketing_spend": 65,
+      "product_launched": true,
+      "stock_price_change": 5.8
+    },
+    {
+      "month": 4,
+      "revenue": 530,
+      "expenses": 340,
+      "profit": 190,
+      "customer_acquisition": 105,
+      "marketing_spend": 60,
+      "product_launched": false,
+      "stock_price_change": -0.5
+    },
+    {
+      "month": 5,
+      "revenue": 610,
+      "expenses": 370,
+      "profit": 240,
+      "customer_acquisition": 140,
+      "marketing_spend": 75,
+      "product_launched": false,
+      "stock_price_change": 3.1
+    },
+    {
+      "month": 6,
+      "revenue": 650,
+      "expenses": 390,
+      "profit": 260,
+      "customer_acquisition": 150,
+      "marketing_spend": 80,
+      "product_launched": false,
+      "stock_price_change": 1.9
+    },
+    {
+      "month": 7,
+      "revenue": 700,
+      "expenses": 400,
+      "profit": 300,
+      "customer_acquisition": 165,
+      "marketing_spend": 85,
+      "product_launched": true,
+      "stock_price_change": 4.5
+    },
+    {
+      "month": 8,
+      "revenue": 680,
+      "expenses": 410,
+      "profit": 270,
+      "customer_acquisition": 160,
+      "marketing_spend": 82,
+      "product_launched": false,
+      "stock_price_change": 0.8
+    },
+    {
+      "month": 9,
+      "revenue": 720,
+      "expenses": 420,
+      "profit": 300,
+      "customer_acquisition": 175,
+      "marketing_spend": 90,
+      "product_launched": false,
+      "stock_price_change": 2.7
+    },
+    {
+      "month": 10,
+      "revenue": 780,
+      "expenses": 450,
+      "profit": 330,
+      "customer_acquisition": 200,
+      "marketing_spend": 95,
+      "product_launched": false,
+      "stock_price_change": 3.9
+    },
+    {
+      "month": 11,
+      "revenue": 850,
+      "expenses": 500,
+      "profit": 350,
+      "customer_acquisition": 220,
+      "marketing_spend": 110,
+      "product_launched": true,
+      "stock_price_change": 6.1
+    },
+    {
+      "month": 12,
+      "revenue": 950,
+      "expenses": 550,
+      "profit": 400,
+      "customer_acquisition": 250,
+      "marketing_spend": 120,
+      "product_launched": false,
+      "stock_price_change": 7.5
+    }
+  ]
+}

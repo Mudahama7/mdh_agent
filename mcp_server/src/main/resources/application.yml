@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: mcp_server
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mdh_ese_db
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      auto-commit: false
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  ai:
+    mcp:
+      server:
+        name: stock-mcp-server
+        type: sync
+        sse-endpoint: /sse
+        sse-message-endpoint: /mcp/message
+server:
+  port: 8085

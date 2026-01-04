@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: mcp_client
+  ai:
+    mcp:
+      client:
+        type: sync
+        sse:
+          connections:
+            server1:
+              url: http://localhost:8085
+              sse-endpoint: /sse
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4.1
+      image:
+        options:
+          model: gpt-image-1
+server:
+  port: 8086
